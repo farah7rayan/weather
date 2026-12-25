@@ -1,0 +1,143 @@
+* {
+    box-sizing: border-box;
+}
+
+body {
+    margin: 0;
+    padding: 20px;
+    background: #f1f1f5;
+    font-family: Arial, sans-serif;
+}
+
+.container {
+    width: 90%;
+    max-width: 700px;
+    min-height: 95vh;
+    margin: auto;
+    background: #101019;
+    color: white;
+    border-radius: 10px;
+    overflow: hidden;
+    position: relative;
+    padding-bottom: 80px;
+}
+
+header {
+    background: #1b1d35;
+    border-bottom: 4px solid #ffc107;
+    padding: 25px;
+    text-align: center;
+}
+
+header h1 {
+    color: #ffc107;
+    margin: 0 0 10px;
+}
+
+header p {
+    color: #aaa;
+}
+
+.search-box {
+    display: flex;
+    gap: 10px;
+    padding: 30px 20px;
+}
+
+input {
+    flex: 1;
+    padding: 17px;
+    border: 2px solid #343348;
+    border-radius: 10px;
+    background: #1b1b2c;
+    color: white;
+    font-size: 15px;
+}
+
+button {
+    background: #ffc107;
+    color: black;
+    border: none;
+    padding: 15px 25px;
+    border-radius: 10px;
+    font-weight: bold;
+    cursor: pointer;
+}
+
+button:hover {
+    background: #e6ad00;
+}
+
+#message {
+    text-align: center;
+    color: #ffc107;
+}
+
+.weather {
+    background: #1b1b2c;
+    margin: 20px;
+    padding: 25px;
+    text-align: center;
+    border-radius: 12px;
+}
+
+.weather h1 {
+    font-size: 50px;
+    color: #ffc107;
+}
+
+.details {
+    display: flex;
+    justify-content: space-around;
+    flex-wrap: wrap;
+    gap: 10px;
+}
+
+.details p {
+    background: #101019;
+    padding: 12px;
+    border-radius: 8px;
+}
+
+.hidden {
+    display: none;
+}
+
+.history-section {
+    padding: 20px;
+}
+
+.history-section h3 {
+    color: #aaa;
+}
+
+#history button {
+    margin: 5px;
+    background: #25253a;
+    color: white;
+    border: 1px solid #555;
+}
+
+footer {
+    position: absolute;
+    bottom: 0;
+    width: 100%;
+    padding: 25px;
+    text-align: center;
+    color: #777;
+    background: #0b0b13;
+}
+
+@media (max-width: 520px) {
+    .search-box {
+        flex-direction: column;
+    }
+
+    .details {
+        flex-direction: column;
+    }
+
+    .container {
+        width: 100%;
+    }
+}

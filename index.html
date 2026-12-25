@@ -1,0 +1,56 @@
+<!DOCTYPE html>
+<html lang="ar" dir="rtl">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>تطبيق الطقس</title>
+    <link rel="stylesheet" href="style.css">
+</head>
+
+<body>
+
+    <div class="container">
+
+        <header>
+            <h1>تطبيق الطقس</h1>
+            <p>واجهة Fetch API والتخزين المحلي (localStorage)</p>
+        </header>
+
+        <div class="search-box">
+            <input type="text" id="cityInput"
+            placeholder="اكتب اسم المدينة (مثلاً: Gaza أو London أو Tokyo)">
+
+            <button onclick="searchWeather()">بحث</button>
+        </div>
+
+        <p id="message"></p>
+
+        <div id="weather" class="weather hidden">
+            <h2 id="cityName"></h2>
+
+            <h1 id="temperature"></h1>
+
+            <p id="description"></p>
+
+            <div class="details">
+                <p>الرطوبة: <span id="humidity"></span></p>
+                <p>سرعة الرياح: <span id="wind"></span></p>
+                <p>الحرارة المحسوسة: <span id="feelsLike"></span></p>
+            </div>
+        </div>
+
+        <div class="history-section">
+            <h3>عمليات البحث الأخيرة</h3>
+            <div id="history"></div>
+        </div>
+
+        <footer>
+            جامعة الأقصى — تصميم وإدارة مواقع الإنترنت 1
+        </footer>
+
+    </div>
+
+    <script src="script.js"></script>
+
+</body>
+</html>
